@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+xgboost
+scikit-optimize
+scipy
+-q xgboost
+scikit-optimize
